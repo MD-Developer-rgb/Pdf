@@ -1,6 +1,14 @@
 {
   "documents": [
     {
+      "id": "hindi-rrt3-questions-and-answers",
+      "title": "Hindi RRT3 QnA",
+      "description": "",
+      "category": "Uncategorized",
+      "path": "pdfs/hindi-rrt3-questions-and-answers.pdf",
+      "uploadedAt": "2026-12-18"
+    },
+    {
       "id": "hindi-rrt3-question-paper",
       "title": "Hindi RRT3 Question Paper.pdf",
       "description": "",
